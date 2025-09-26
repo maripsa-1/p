@@ -1,0 +1,176 @@
+ <!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>El Rincón Verde - Tienda de Plantas</title>
+    
+    <style>
+        /* Base Styles */
+        body {
+            font-family: 'Arial', sans-serif;
+            /* Fondo Verde Vibrante */
+            background-color: #4CAF50; 
+            color: #333; /* Texto oscuro para contraste */
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+        }
+
+        /* Header (Encabezado) */
+        header {
+            background-color: #2E7D32; /* Un verde más oscuro */
+            color: white;
+            padding: 20px 0;
+            text-align: center;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2.5em;
+        }
+
+        header p {
+            margin: 5px 0 0;
+            font-size: 1.1em;
+        }
+
+        /* Main Content Container */
+        .container {
+            max-width: 1200px;
+            margin: 40px auto;
+            padding: 20px;
+            display: flex;
+            flex-wrap: wrap; /* Permite que las tarjetas se envuelvan en pantallas pequeñas */
+            gap: 30px; /* Espacio entre las tarjetas */
+            justify-content: center;
+        }
+
+        /* Plant Card Styles */
+        .plant-card {
+            background-color: #FFFFFF; /* Fondo blanco para las tarjetas */
+            border-radius: 10px;
+            box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+            padding: 20px;
+            text-align: center;
+            width: 300px; /* Ancho fijo para las tarjetas */
+            transition: transform 0.3s ease-in-out;
+        }
+
+        .plant-card:hover {
+            transform: translateY(-5px); /* Pequeño efecto al pasar el ratón */
+            box-shadow: 0 12px 20px rgba(0, 0, 0, 0.3);
+        }
+
+        .plant-card h2 {
+            color: #4CAF50; /* Título de planta en verde */
+            margin-top: 10px;
+            font-size: 1.8em;
+        }
+
+        .description {
+            font-size: 0.9em;
+            color: #666;
+            margin: 10px 0;
+            min-height: 40px; /* Asegura un espacio similar para descripciones cortas */
+        }
+
+        .price {
+            font-size: 1.5em;
+            color: #388E3C; /* Precio en verde oscuro */
+            font-weight: bold;
+            margin: 15px 0;
+        }
+
+        /* Image Placeholder */
+        .image-placeholder {
+            width: 100%;
+            height: 200px;
+            background-color: #E8F5E9; /* Fondo muy claro para la imagen */
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 15px;
+            overflow: hidden; /* Para contener la imagen si se agrega */
+        }
+
+        .image-placeholder p {
+            color: #9E9E9E;
+            font-style: italic;
+        }
+
+        .plant-image {
+            width: 100%;
+            height: 100%;
+            object-fit: cover; /* Asegura que la imagen cubra el área */
+            display: none; /* Oculta el texto "Imagen de Planta" cuando se añade la imagen */
+        }
+
+        /* Buy Button */
+        .buy-btn {
+            background-color: #FF9800; /* Naranja para el botón (llamativo) */
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 1em;
+            font-weight: bold;
+            transition: background-color 0.3s;
+            width: 100%;
+        }
+
+        .buy-btn:hover {
+            background-color: #F57C00; /* Naranja más oscuro al pasar el ratón */
+        }
+
+        /* Footer */
+        footer {
+            background-color: #1B5E20; /* Verde muy oscuro para el pie de página */
+            color: white;
+            text-align: center;
+            padding: 10px 0;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>El Rincón Verde</h1>
+        <p>Tu oasis personal. Plantas felices para hogares felices.</p>
+    </header>
+
+    <main class="container">
+        <section class="plant-card">
+            <div class="image-placeholder">
+                <img src="placeholder-monstera.jpg" alt="Monstera Deliciosa" class="plant-image">
+                <p>Imagen de Planta</p>
+            </div>
+            <h2>Monstera Deliciosa</h2>
+            <p class="description">La favorita de todos. Hojas grandes y con cortes únicos. Perfecta para interiores con luz indirecta.</p>
+            <p class="price">$25.00</p>
+            <button class="buy-btn">Comprar Ahora</button>
+        </section>
+
+        <section class="plant-card">
+            <div class="image-placeholder">
+                <img src="placeholder-suculenta.jpg" alt="Set de Suculentas" class="plant-image">
+                <p>Imagen de Planta</p>
+            </div>
+            <h2>Set de Suculentas</h2>
+            <p class="description">Variedad de 3 suculentas fáciles de cuidar. Ideales para escritorios y ventanas soleadas.</p>
+            <p class="price">$15.00</p>
+            <button class="buy-btn">Comprar Ahora</button>
+        </section>
+        
+        </main>
+
+    <footer>
+        <p>&copy; 2024 El Rincón Verde. Todos los derechos reservados.</p>
+    </footer>
+
+</body>
+</html>
